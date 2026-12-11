@@ -20,7 +20,7 @@ export const Route = createFileRoute("/login/cliente")({
 function LoginClientePage() {
   const navigate = useNavigate();
   const [email, setEmail] = useState("laura.andrade@gmail.com");
-  const [password, setPassword] = useState("••••••••");
+  const [password, setPassword] = useState("");
   const [error, setError] = useState("");
 
   function handleSubmit(e: FormEvent) {

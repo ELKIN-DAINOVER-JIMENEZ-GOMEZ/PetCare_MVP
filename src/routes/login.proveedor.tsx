@@ -20,7 +20,7 @@ export const Route = createFileRoute("/login/proveedor")({
 function LoginProveedorPage() {
   const navigate = useNavigate();
   const [email, setEmail] = useState("contacto@veterinaria.com");
-  const [password, setPassword] = useState("••••••••");
+  const [password, setPassword] = useState("");
   const [error, setError] = useState("");
 
   function handleSubmit(e: FormEvent) {
