@@ -9,7 +9,7 @@
 
 ---
 
-## 📌 Tabla de contenido
+## Tabla de contenido
 
 1. [Problema que resuelve](#-problema-que-resuelve)
 2. [Funcionalidades](#-funcionalidades)
